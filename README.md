@@ -1,0 +1,2 @@
+# fertlo-store
+&lt;html>&lt;head>&lt;meta charset=utf-8>&lt;title>Fertlo&lt;/title>&lt;style>body{background:#111;color:#fff;text-align:center;font-family:sans-serif;margin-top:100px}a{background:#556b2f;color:#fff;padding:10px 20px;text-decoration:none;border-radius:5px}&lt;/style>&lt;/head>&lt;body>&lt;h1>FERTLO&lt;/h1>&lt;p>Streetwear that speaks&lt;/p>&lt;a href="#">Shop Now&lt;/a>&lt;/body>&lt;/html>
